@@ -1,0 +1,60 @@
+header {
+ background-color: #eed3d3;
+ padding: 10px;
+}
+nav {
+ background-color: #d5e6fe;
+ padding: 10px;
+ margin: 5px 0;
+}
+main {
+ background-color: #fedbec;
+ padding: 10px;
+}
+section {
+ background-color: #e4fee4;
+ margin: 10px 0;
+ padding: 10px;
+}
+article {
+ background-color: #efe6fe;
+ margin: 10px 0;
+ padding: 10px;
+}
+footer {
+ background-color: #ffe6f8;
+ padding: 10px;
+ margin-top: 20px;
+ text-align: center;
+}
+table {
+ border-collapse: collapse;
+ width: 100%;
+ margin: 10px 0;
+}
+table, th, td {
+ border: 1px solid #444;
+ padding: 5px;
+ text-align: center;
+}
+figure {
+ background-color: #fafafa;
+ padding: 10px;
+ margin: 10px 0;
+ border: 1px dashed #ccc;
+}
+figcaption {
+ font-style: italic;
+ text-align: center;
+ color: #333;
+}
+h1 {
+ color: #222222;
+ font-family: Roboto;
+ font-size: 50px;
+ text-align: center;
+}
+body {
+ background-image: linear-gradient(to left, #7B18C4, #DE6DCF);
+ font-family: Roboto;
+}
